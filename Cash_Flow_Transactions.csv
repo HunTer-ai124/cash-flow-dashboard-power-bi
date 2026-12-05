@@ -1,0 +1,880 @@
+Transaction ID,Date,Type,Category,Description,Counterparty,Amount (NGN),Payment Method
+TX-0001,2025-01-01,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,1683000.0,Bank transfer
+TX-0002,2025-01-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0003,2025-01-02,Cash In,Sales - Restaurants,Payment INV-1043,Corner Table Cafe,1016000.0,Bank transfer
+TX-0004,2025-01-03,Cash In,Sales - Supermarkets,Payment INV-1001,Greenfield Supermarket,4921000.0,Bank transfer
+TX-0005,2025-01-03,Cash In,Sales - Supermarkets,Payment INV-1006,Palm Court Stores,1123000.0,Bank transfer
+TX-0006,2025-01-10,Cash In,Sales - Hotels,Payment INV-1016,Sunrise Hotel Lagos,1209000.0,Bank transfer
+TX-0007,2025-01-11,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2025000.0,Bank transfer
+TX-0008,2025-01-12,Cash In,Sales - Supermarkets,Payment INV-1042,Kings Mart,841000.0,Bank transfer
+TX-0009,2025-01-12,Cash In,Sales - Supermarkets,Payment INV-1039,Kings Mart,925000.0,Bank transfer
+TX-0010,2025-01-14,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,887000.0,Bank transfer
+TX-0011,2025-01-15,Cash Out,Insurance,Annual stock and vehicle insurance,Insurer,3200000.0,Bank transfer
+TX-0012,2025-01-16,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,306000.0,Bank transfer
+TX-0013,2025-01-17,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,275000.0,Cash
+TX-0014,2025-01-17,Cash In,Sales - Restaurants,Payment INV-1033,Spice Route Kitchen,1822000.0,Bank transfer
+TX-0015,2025-01-17,Cash In,Sales - Restaurants,Payment INV-1034,Spice Route Kitchen,1443000.0,Bank transfer
+TX-0016,2025-01-17,Cash In,Sales - Supermarkets,Payment INV-1041,Kings Mart,808000.0,POS
+TX-0017,2025-01-18,Cash Out,Marketing,Social media ads and flyers,Ad platforms,326000.0,Card
+TX-0018,2025-01-18,Cash In,Sales - Hotels,Payment INV-1017,Sunrise Hotel Lagos,1226000.0,Bank transfer
+TX-0019,2025-01-19,Cash In,Sales - Restaurants,Payment INV-1065,Corner Table Cafe,550000.0,Bank transfer
+TX-0020,2025-01-20,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,1794000.0,Bank transfer
+TX-0021,2025-01-20,Cash In,Sales - Restaurants,Payment INV-1066,Corner Table Cafe,653000.0,Bank transfer
+TX-0022,2025-01-20,Cash In,Sales - Restaurants,Payment INV-1064,Corner Table Cafe,598000.0,Bank transfer
+TX-0023,2025-01-22,Cash In,Sales - Hotels,Payment INV-1015,Sunrise Hotel Lagos,1482000.0,Bank transfer
+TX-0024,2025-01-22,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,232000.0,Cash
+TX-0025,2025-01-22,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,303000.0,Cash
+TX-0026,2025-01-22,Cash In,Sales - Supermarkets,Payment INV-1030,Palm Court Stores,1941000.0,Bank transfer
+TX-0027,2025-01-22,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,1866000.0,Bank transfer
+TX-0028,2025-01-23,Cash In,Sales - Supermarkets,Payment INV-1029,Palm Court Stores,2046000.0,POS
+TX-0029,2025-01-24,Cash In,Sales - Hotels,Payment INV-1038,Sunrise Hotel Lagos,1334000.0,Bank transfer
+TX-0030,2025-01-25,Cash In,Sales - Supermarkets,Payment INV-1025,Greenfield Supermarket,2776000.0,Bank transfer
+TX-0031,2025-01-28,Cash In,Sales - Hotels,Payment INV-1037,Sunrise Hotel Lagos,1112000.0,Bank transfer
+TX-0032,2025-01-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0033,2025-01-29,Cash In,Sales - Supermarkets,Payment INV-1028,Palm Court Stores,2061000.0,Bank transfer
+TX-0034,2025-01-29,Cash In,Sales - Restaurants,Payment INV-1056,Spice Route Kitchen,718000.0,Bank transfer
+TX-0035,2025-01-30,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,215000.0,Cash
+TX-0036,2025-01-30,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,1752000.0,Bank transfer
+TX-0037,2025-01-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,54000.0,Bank
+TX-0038,2025-01-31,Cash In,Sales - Restaurants,Payment INV-1053,Harbour View Restaurant,947000.0,Bank transfer
+TX-0039,2025-02-01,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,1967000.0,Bank transfer
+TX-0040,2025-02-01,Cash In,Sales - Supermarkets,Payment INV-1024,Greenfield Supermarket,2516000.0,Bank transfer
+TX-0041,2025-02-01,Cash In,Sales - Supermarkets,Payment INV-1026,Greenfield Supermarket,2509000.0,POS
+TX-0042,2025-02-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0043,2025-02-02,Cash In,Sales - Supermarkets,Payment INV-1061,Kings Mart,765000.0,Bank transfer
+TX-0044,2025-02-03,Cash In,Sales - Restaurants,Payment INV-1052,Harbour View Restaurant,788000.0,Bank transfer
+TX-0045,2025-02-03,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,1785000.0,Bank transfer
+TX-0046,2025-02-05,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,1929000.0,Bank transfer
+TX-0047,2025-02-05,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2108000.0,Bank transfer
+TX-0048,2025-02-06,Cash In,Sales - Supermarkets,Payment INV-1027,Greenfield Supermarket,2686000.0,Bank transfer
+TX-0049,2025-02-07,Cash In,Sales - Restaurants,Payment INV-1054,Harbour View Restaurant,859000.0,Bank transfer
+TX-0050,2025-02-09,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,833000.0,Bank transfer
+TX-0051,2025-02-10,Cash In,Sales - Supermarkets,Payment INV-1046,Greenfield Supermarket,2280000.0,POS
+TX-0052,2025-02-11,Cash In,Sales - Supermarkets,Payment INV-1049,Palm Court Stores,1215000.0,Bank transfer
+TX-0053,2025-02-12,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2184000.0,Bank transfer
+TX-0054,2025-02-13,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,233000.0,Cash
+TX-0055,2025-02-14,Cash Out,Marketing,Social media ads and flyers,Ad platforms,158000.0,Card
+TX-0056,2025-02-15,Cash In,Sales - Restaurants,Payment INV-1055,Spice Route Kitchen,797000.0,POS
+TX-0057,2025-02-15,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,399000.0,Bank transfer
+TX-0058,2025-02-16,Cash In,Sales - Restaurants,Payment INV-1057,Spice Route Kitchen,790000.0,POS
+TX-0059,2025-02-17,Cash In,Sales - Restaurants,Payment INV-1082,Corner Table Cafe,623000.0,Bank transfer
+TX-0060,2025-02-17,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,294000.0,Cash
+TX-0061,2025-02-17,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,195000.0,Cash
+TX-0062,2025-02-18,Cash In,Sales - Supermarkets,Payment INV-1062,Kings Mart,656000.0,POS
+TX-0063,2025-02-18,Cash In,Sales - Hotels,Payment INV-1036,Sunrise Hotel Lagos,1349000.0,Bank transfer
+TX-0064,2025-02-19,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,1587000.0,Bank transfer
+TX-0065,2025-02-19,Cash In,Sales - Hotels,Payment INV-1059,Sunrise Hotel Lagos,1031000.0,Bank transfer
+TX-0066,2025-02-19,Cash In,Sales - Restaurants,Payment INV-1083,Corner Table Cafe,557000.0,Bank transfer
+TX-0067,2025-02-19,Cash In,Sales - Supermarkets,Payment INV-1051,Palm Court Stores,1085000.0,Bank transfer
+TX-0068,2025-02-20,Cash In,Sales - Hotels,Payment INV-1035,Sunrise Hotel Lagos,1253000.0,Bank transfer
+TX-0069,2025-02-22,Cash In,Sales - Supermarkets,Payment INV-1063,Kings Mart,696000.0,Bank transfer
+TX-0070,2025-02-22,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,202000.0,Cash
+TX-0071,2025-02-26,Cash In,Sales - Restaurants,Payment INV-1071,Harbour View Restaurant,705000.0,Bank transfer
+TX-0072,2025-02-26,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,1582000.0,Bank transfer
+TX-0073,2025-02-27,Cash In,Sales - Supermarkets,Payment INV-1050,Palm Court Stores,1046000.0,Bank transfer
+TX-0074,2025-02-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0075,2025-02-28,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,70000.0,Bank
+TX-0076,2025-03-01,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,217000.0,Cash
+TX-0077,2025-03-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0078,2025-03-04,Cash In,Sales - Restaurants,Payment INV-1075,Spice Route Kitchen,981000.0,Bank transfer
+TX-0079,2025-03-05,Cash In,Sales - Supermarkets,Payment INV-1048,Greenfield Supermarket,2173000.0,Bank transfer
+TX-0080,2025-03-06,Cash In,Sales - Restaurants,Payment INV-1084,Corner Table Cafe,685000.0,Bank transfer
+TX-0081,2025-03-06,Cash In,Sales - Hotels,Payment INV-1060,Sunrise Hotel Lagos,1089000.0,Bank transfer
+TX-0082,2025-03-09,Cash In,Sales - Hotels,Payment INV-1058,Sunrise Hotel Lagos,974000.0,Bank transfer
+TX-0083,2025-03-09,Cash In,Sales - Restaurants,Payment INV-1076,Spice Route Kitchen,1300000.0,POS
+TX-0084,2025-03-10,Cash Out,Taxes,VAT and company tax payment,FIRS / LIRS,2220000.0,Bank transfer
+TX-0085,2025-03-10,Cash In,Sales - Restaurants,Payment INV-1073,Harbour View Restaurant,697000.0,Bank transfer
+TX-0086,2025-03-11,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,188000.0,Cash
+TX-0087,2025-03-11,Cash In,Sales - Supermarkets,Payment INV-1069,Palm Court Stores,1650000.0,Bank transfer
+TX-0088,2025-03-12,Cash In,Sales - Restaurants,Payment INV-1103,Corner Table Cafe,541000.0,Bank transfer
+TX-0089,2025-03-12,Cash In,Sales - Restaurants,Payment INV-1074,Harbour View Restaurant,769000.0,Bank transfer
+TX-0090,2025-03-13,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,281000.0,Cash
+TX-0091,2025-03-13,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,1850000.0,Bank transfer
+TX-0092,2025-03-14,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2153000.0,Bank transfer
+TX-0093,2025-03-15,Cash In,Sales - Supermarkets,Payment INV-1080,Kings Mart,1309000.0,Bank transfer
+TX-0094,2025-03-15,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,795000.0,Bank transfer
+TX-0095,2025-03-16,Cash In,Sales - Supermarkets,Payment INV-1047,Greenfield Supermarket,2213000.0,Bank transfer
+TX-0096,2025-03-17,Cash In,Sales - Restaurants,Payment INV-1072,Harbour View Restaurant,722000.0,Bank transfer
+TX-0097,2025-03-19,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2250000.0,Bank transfer
+TX-0098,2025-03-20,Cash Out,Marketing,Social media ads and flyers,Ad platforms,320000.0,Card
+TX-0099,2025-03-21,Cash In,Sales - Supermarkets,Payment INV-1067,Greenfield Supermarket,3232000.0,Bank transfer
+TX-0100,2025-03-22,Cash In,Sales - Restaurants,Payment INV-1102,Corner Table Cafe,473000.0,Bank transfer
+TX-0101,2025-03-22,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2532000.0,Bank transfer
+TX-0102,2025-03-22,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2205000.0,Bank transfer
+TX-0103,2025-03-23,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,215000.0,Cash
+TX-0104,2025-03-24,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,399000.0,Bank transfer
+TX-0105,2025-03-25,Cash In,Sales - Supermarkets,Payment INV-1081,Kings Mart,1027000.0,Bank transfer
+TX-0106,2025-03-28,Cash In,Sales - Restaurants,Payment INV-1091,Harbour View Restaurant,899000.0,Bank transfer
+TX-0107,2025-03-28,Cash In,Sales - Supermarkets,Payment INV-1070,Palm Court Stores,1917000.0,Bank transfer
+TX-0108,2025-03-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0109,2025-03-29,Cash In,Sales - Restaurants,Payment INV-1095,Spice Route Kitchen,1314000.0,Bank transfer
+TX-0110,2025-03-30,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2451000.0,Bank transfer
+TX-0111,2025-03-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,64000.0,Bank
+TX-0112,2025-03-31,Cash In,Sales - Restaurants,Payment INV-1105,Corner Table Cafe,462000.0,Bank transfer
+TX-0113,2025-03-31,Cash In,Sales - Restaurants,Payment INV-1092,Harbour View Restaurant,918000.0,Bank transfer
+TX-0114,2025-04-01,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2037000.0,Bank transfer
+TX-0115,2025-04-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0116,2025-04-02,Cash In,Loan Received,Bank loan disbursed (24 months),Bank,18000000.0,Bank transfer
+TX-0117,2025-04-03,Cash In,Sales - Hotels,Payment INV-1078,Sunrise Hotel Lagos,1020000.0,Bank transfer
+TX-0118,2025-04-04,Cash In,Sales - Supermarkets,Payment INV-1088,Palm Court Stores,1471000.0,Bank transfer
+TX-0119,2025-04-05,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,265000.0,Cash
+TX-0120,2025-04-05,Cash In,Sales - Supermarkets,Payment INV-1100,Kings Mart,783000.0,Bank transfer
+TX-0121,2025-04-05,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2115000.0,Bank transfer
+TX-0122,2025-04-06,Cash In,Sales - Supermarkets,Payment INV-1101,Kings Mart,911000.0,Bank transfer
+TX-0123,2025-04-06,Cash Out,Marketing,Social media ads and flyers,Ad platforms,206000.0,Card
+TX-0124,2025-04-07,Cash In,Sales - Supermarkets,Payment INV-1068,Greenfield Supermarket,3279000.0,POS
+TX-0125,2025-04-09,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,683000.0,Bank transfer
+TX-0126,2025-04-09,Cash In,Sales - Restaurants,Payment INV-1104,Corner Table Cafe,481000.0,Bank transfer
+TX-0127,2025-04-11,Cash In,Sales - Supermarkets,Payment INV-1089,Palm Court Stores,1395000.0,Bank transfer
+TX-0128,2025-04-12,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2478000.0,Bank transfer
+TX-0129,2025-04-13,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,255000.0,Cash
+TX-0130,2025-04-14,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2073000.0,Bank transfer
+TX-0131,2025-04-14,Cash In,Sales - Restaurants,Payment INV-1093,Harbour View Restaurant,1150000.0,Bank transfer
+TX-0132,2025-04-14,Cash In,Sales - Supermarkets,Payment INV-1085,Greenfield Supermarket,2895000.0,Bank transfer
+TX-0133,2025-04-14,Cash In,Sales - Supermarkets,Payment INV-1099,Kings Mart,967000.0,Bank transfer
+TX-0134,2025-04-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0135,2025-04-15,Cash In,Sales - Hotels,Payment INV-1079,Sunrise Hotel Lagos,1012000.0,Bank transfer
+TX-0136,2025-04-17,Cash In,Sales - Hotels,Payment INV-1077,Sunrise Hotel Lagos,1088000.0,Bank transfer
+TX-0137,2025-04-17,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,1828000.0,Bank transfer
+TX-0138,2025-04-18,Cash In,Sales - Restaurants,Payment INV-1094,Spice Route Kitchen,1234000.0,Bank transfer
+TX-0139,2025-04-21,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,1741000.0,Bank transfer
+TX-0140,2025-04-23,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,317000.0,Cash
+TX-0141,2025-04-23,Cash In,Sales - Restaurants,Payment INV-1123,Corner Table Cafe,621000.0,Bank transfer
+TX-0142,2025-04-23,Cash In,Sales - Restaurants,Payment INV-1112,Harbour View Restaurant,858000.0,Bank transfer
+TX-0143,2025-04-23,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,342000.0,Bank transfer
+TX-0144,2025-04-24,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,255000.0,Cash
+TX-0145,2025-04-25,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2376000.0,Bank transfer
+TX-0146,2025-04-25,Cash In,Sales - Restaurants,Payment INV-1122,Corner Table Cafe,614000.0,Bank transfer
+TX-0147,2025-04-25,Cash In,Sales - Supermarkets,Payment INV-1087,Greenfield Supermarket,2855000.0,Bank transfer
+TX-0148,2025-04-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0149,2025-04-28,Cash In,Sales - Supermarkets,Payment INV-1090,Palm Court Stores,1464000.0,POS
+TX-0150,2025-04-30,Cash In,Sales - Supermarkets,Payment INV-1119,Kings Mart,742000.0,Bank transfer
+TX-0151,2025-04-30,Cash In,Sales - Supermarkets,Payment INV-1086,Greenfield Supermarket,2344000.0,Bank transfer
+TX-0152,2025-04-30,Cash In,Sales - Restaurants,Payment INV-1111,Harbour View Restaurant,851000.0,Bank transfer
+TX-0153,2025-04-30,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,55000.0,Bank
+TX-0154,2025-05-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0155,2025-05-02,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,191000.0,Cash
+TX-0156,2025-05-02,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,190000.0,Cash
+TX-0157,2025-05-04,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,234000.0,Cash
+TX-0158,2025-05-05,Cash In,Sales - Restaurants,Payment INV-1110,Harbour View Restaurant,1003000.0,Bank transfer
+TX-0159,2025-05-06,Cash In,Sales - Restaurants,Payment INV-1121,Corner Table Cafe,741000.0,Bank transfer
+TX-0160,2025-05-08,Cash In,Sales - Restaurants,Payment INV-1113,Spice Route Kitchen,1100000.0,Bank transfer
+TX-0161,2025-05-08,Cash In,Sales - Supermarkets,Payment INV-1120,Kings Mart,845000.0,Bank transfer
+TX-0162,2025-05-09,Cash In,Sales - Restaurants,Payment INV-1114,Spice Route Kitchen,1204000.0,Bank transfer
+TX-0163,2025-05-09,Cash In,Sales - Hotels,Payment INV-1096,Sunrise Hotel Lagos,1056000.0,Bank transfer
+TX-0164,2025-05-09,Cash In,Sales - Hotels,Payment INV-1097,Sunrise Hotel Lagos,1318000.0,Bank transfer
+TX-0165,2025-05-12,Cash In,Sales - Supermarkets,Payment INV-1108,Palm Court Stores,1976000.0,Bank transfer
+TX-0166,2025-05-12,Cash In,Sales - Hotels,Payment INV-1098,Sunrise Hotel Lagos,1143000.0,Bank transfer
+TX-0167,2025-05-15,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2301000.0,Bank transfer
+TX-0168,2025-05-15,Cash Out,Marketing,Social media ads and flyers,Ad platforms,177000.0,Card
+TX-0169,2025-05-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0170,2025-05-15,Cash In,Sales - Supermarkets,Payment INV-1109,Palm Court Stores,1659000.0,Bank transfer
+TX-0171,2025-05-15,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2216000.0,Bank transfer
+TX-0172,2025-05-18,Cash In,Sales - Restaurants,Payment INV-1129,Harbour View Restaurant,1177000.0,Bank transfer
+TX-0173,2025-05-19,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,803000.0,Bank transfer
+TX-0174,2025-05-22,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,354000.0,Bank transfer
+TX-0175,2025-05-22,Cash In,Sales - Supermarkets,Payment INV-1106,Greenfield Supermarket,3821000.0,Bank transfer
+TX-0176,2025-05-24,Cash In,Sales - Restaurants,Payment INV-1142,Corner Table Cafe,715000.0,Bank transfer
+TX-0177,2025-05-25,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2102000.0,Bank transfer
+TX-0178,2025-05-27,Cash In,Sales - Supermarkets,Payment INV-1118,Kings Mart,813000.0,Bank transfer
+TX-0179,2025-05-27,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2122000.0,Bank transfer
+TX-0180,2025-05-28,Cash In,Sales - Restaurants,Payment INV-1133,Spice Route Kitchen,1524000.0,Bank transfer
+TX-0181,2025-05-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0182,2025-05-30,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2515000.0,Bank transfer
+TX-0183,2025-05-30,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,243000.0,Cash
+TX-0184,2025-05-30,Cash In,Sales - Hotels,Payment INV-1117,Sunrise Hotel Lagos,1127000.0,Bank transfer
+TX-0185,2025-05-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,45000.0,Bank
+TX-0186,2025-05-31,Cash In,Sales - Supermarkets,Payment INV-1107,Greenfield Supermarket,3951000.0,Bank transfer
+TX-0187,2025-06-01,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2043000.0,Bank transfer
+TX-0188,2025-06-01,Cash In,Sales - Supermarkets,Payment INV-1139,Kings Mart,620000.0,Bank transfer
+TX-0189,2025-06-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0190,2025-06-02,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,182000.0,Cash
+TX-0191,2025-06-02,Cash In,Sales - Restaurants,Payment INV-1132,Spice Route Kitchen,1350000.0,Bank transfer
+TX-0192,2025-06-03,Cash In,Sales - Hotels,Payment INV-1115,Sunrise Hotel Lagos,1072000.0,Bank transfer
+TX-0193,2025-06-03,Cash In,Sales - Restaurants,Payment INV-1143,Corner Table Cafe,823000.0,Bank transfer
+TX-0194,2025-06-07,Cash In,Sales - Restaurants,Payment INV-1141,Corner Table Cafe,770000.0,Bank transfer
+TX-0195,2025-06-08,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2266000.0,Bank transfer
+TX-0196,2025-06-10,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,693000.0,Bank transfer
+TX-0197,2025-06-10,Cash In,Sales - Restaurants,Payment INV-1130,Harbour View Restaurant,1220000.0,Bank transfer
+TX-0198,2025-06-10,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,445000.0,Bank transfer
+TX-0199,2025-06-10,Cash Out,Equipment,Cold room installation,Coldtech Engineers,9500000.0,Bank transfer
+TX-0200,2025-06-12,Cash In,Sales - Supermarkets,Payment INV-1128,Palm Court Stores,2376000.0,Bank transfer
+TX-0201,2025-06-13,Cash In,Sales - Supermarkets,Payment INV-1140,Kings Mart,788000.0,POS
+TX-0202,2025-06-13,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,258000.0,Cash
+TX-0203,2025-06-14,Cash In,Sales - Supermarkets,Payment INV-1125,Greenfield Supermarket,2456000.0,Bank transfer
+TX-0204,2025-06-14,Cash In,Sales - Hotels,Payment INV-1116,Sunrise Hotel Lagos,976000.0,Bank transfer
+TX-0205,2025-06-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0206,2025-06-15,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,192000.0,Cash
+TX-0207,2025-06-15,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,274000.0,Cash
+TX-0208,2025-06-16,Cash In,Sales - Supermarkets,Payment INV-1127,Palm Court Stores,2079000.0,Bank transfer
+TX-0209,2025-06-16,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2612000.0,Bank transfer
+TX-0210,2025-06-16,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2519000.0,Bank transfer
+TX-0211,2025-06-17,Cash In,Sales - Restaurants,Payment INV-1131,Harbour View Restaurant,1025000.0,Bank transfer
+TX-0212,2025-06-18,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2354000.0,Bank transfer
+TX-0213,2025-06-18,Cash In,Sales - Restaurants,Payment INV-1164,Corner Table Cafe,1013000.0,POS
+TX-0214,2025-06-19,Cash In,Sales - Supermarkets,Payment INV-1138,Kings Mart,661000.0,Bank transfer
+TX-0215,2025-06-20,Cash In,Sales - Restaurants,Payment INV-1154,Spice Route Kitchen,943000.0,Bank transfer
+TX-0216,2025-06-21,Cash Out,Marketing,Social media ads and flyers,Ad platforms,301000.0,Card
+TX-0217,2025-06-23,Cash In,Sales - Supermarkets,Payment INV-1137,Kings Mart,606000.0,Bank transfer
+TX-0218,2025-06-24,Cash In,Sales - Restaurants,Payment INV-1151,Harbour View Restaurant,1528000.0,Bank transfer
+TX-0219,2025-06-25,Cash In,Sales - Supermarkets,Payment INV-1124,Greenfield Supermarket,2572000.0,Bank transfer
+TX-0220,2025-06-26,Cash In,Sales - Restaurants,Payment INV-1152,Harbour View Restaurant,1363000.0,Bank transfer
+TX-0221,2025-06-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0222,2025-06-29,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2412000.0,Bank transfer
+TX-0223,2025-06-30,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,60000.0,Bank
+TX-0224,2025-06-30,Cash In,Sales - Supermarkets,Payment INV-1126,Greenfield Supermarket,2477000.0,Bank transfer
+TX-0225,2025-07-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0226,2025-07-02,Cash In,Sales - Restaurants,Payment INV-1155,Spice Route Kitchen,753000.0,Bank transfer
+TX-0227,2025-07-06,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2587000.0,Bank transfer
+TX-0228,2025-07-06,Cash In,Sales - Restaurants,Payment INV-1153,Spice Route Kitchen,790000.0,Bank transfer
+TX-0229,2025-07-08,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,205000.0,Cash
+TX-0230,2025-07-08,Cash In,Sales - Supermarkets,Payment INV-1149,Palm Court Stores,879000.0,Bank transfer
+TX-0231,2025-07-09,Cash Out,Marketing,Social media ads and flyers,Ad platforms,239000.0,Card
+TX-0232,2025-07-10,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,185000.0,Cash
+TX-0233,2025-07-12,Cash In,Sales - Supermarkets,Payment INV-1146,Greenfield Supermarket,2421000.0,Bank transfer
+TX-0234,2025-07-12,Cash In,Sales - Restaurants,Payment INV-1163,Corner Table Cafe,1158000.0,Bank transfer
+TX-0235,2025-07-13,Cash In,Sales - Hotels,Payment INV-1135,Sunrise Hotel Lagos,1260000.0,Bank transfer
+TX-0236,2025-07-13,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,1966000.0,Bank transfer
+TX-0237,2025-07-14,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,692000.0,Bank transfer
+TX-0238,2025-07-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0239,2025-07-17,Cash In,Sales - Supermarkets,Payment INV-1160,Kings Mart,902000.0,Bank transfer
+TX-0240,2025-07-18,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,441000.0,Bank transfer
+TX-0241,2025-07-19,Cash In,Sales - Hotels,Payment INV-1156,Sunrise Hotel Lagos,866000.0,Bank transfer
+TX-0242,2025-07-19,Cash In,Sales - Supermarkets,Payment INV-1150,Palm Court Stores,1046000.0,Bank transfer
+TX-0243,2025-07-20,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,295000.0,Cash
+TX-0244,2025-07-20,Cash In,Sales - Supermarkets,Payment INV-1161,Kings Mart,865000.0,Bank transfer
+TX-0245,2025-07-20,Cash In,Sales - Hotels,Payment INV-1136,Sunrise Hotel Lagos,1382000.0,Bank transfer
+TX-0246,2025-07-20,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2355000.0,Bank transfer
+TX-0247,2025-07-20,Cash In,Sales - Restaurants,Payment INV-1184,Corner Table Cafe,620000.0,Bank transfer
+TX-0248,2025-07-20,Cash In,Sales - Supermarkets,Payment INV-1162,Kings Mart,946000.0,Bank transfer
+TX-0249,2025-07-21,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2343000.0,Bank transfer
+TX-0250,2025-07-22,Cash In,Sales - Restaurants,Payment INV-1172,Harbour View Restaurant,1043000.0,Bank transfer
+TX-0251,2025-07-22,Cash In,Sales - Supermarkets,Payment INV-1144,Greenfield Supermarket,2179000.0,Bank transfer
+TX-0252,2025-07-23,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2091000.0,Bank transfer
+TX-0253,2025-07-25,Cash In,Sales - Restaurants,Payment INV-1174,Spice Route Kitchen,1546000.0,Bank transfer
+TX-0254,2025-07-25,Cash In,Sales - Supermarkets,Payment INV-1145,Greenfield Supermarket,2219000.0,Bank transfer
+TX-0255,2025-07-28,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,309000.0,Cash
+TX-0256,2025-07-28,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2487000.0,Bank transfer
+TX-0257,2025-07-28,Cash In,Sales - Hotels,Payment INV-1134,Sunrise Hotel Lagos,1304000.0,Bank transfer
+TX-0258,2025-07-28,Cash In,Sales - Supermarkets,Payment INV-1148,Palm Court Stores,1023000.0,Bank transfer
+TX-0259,2025-07-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0260,2025-07-29,Cash In,Sales - Restaurants,Payment INV-1175,Spice Route Kitchen,1222000.0,Bank transfer
+TX-0261,2025-07-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,59000.0,Bank
+TX-0262,2025-08-01,Cash In,Sales - Hotels,Payment INV-1157,Sunrise Hotel Lagos,973000.0,Bank transfer
+TX-0263,2025-08-01,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2691000.0,Bank transfer
+TX-0264,2025-08-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0265,2025-08-02,Cash In,Sales - Hotels,Payment INV-1159,Sunrise Hotel Lagos,829000.0,Bank transfer
+TX-0266,2025-08-02,Cash In,Sales - Supermarkets,Payment INV-1147,Palm Court Stores,940000.0,Bank transfer
+TX-0267,2025-08-03,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,237000.0,Cash
+TX-0268,2025-08-03,Cash In,Sales - Restaurants,Payment INV-1173,Harbour View Restaurant,1114000.0,Bank transfer
+TX-0269,2025-08-04,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2214000.0,Bank transfer
+TX-0270,2025-08-05,Cash In,Sales - Supermarkets,Payment INV-1165,Greenfield Supermarket,2682000.0,Bank transfer
+TX-0271,2025-08-05,Cash In,Sales - Restaurants,Payment INV-1171,Harbour View Restaurant,948000.0,Bank transfer
+TX-0272,2025-08-06,Cash In,Sales - Restaurants,Payment INV-1183,Corner Table Cafe,715000.0,Bank transfer
+TX-0273,2025-08-06,Cash In,Sales - Restaurants,Payment INV-1182,Corner Table Cafe,668000.0,Bank transfer
+TX-0274,2025-08-06,Cash In,Sales - Supermarkets,Payment INV-1179,Kings Mart,1024000.0,Bank transfer
+TX-0275,2025-08-09,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2615000.0,Bank transfer
+TX-0276,2025-08-11,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,240000.0,Cash
+TX-0277,2025-08-12,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2763000.0,Bank transfer
+TX-0278,2025-08-12,Cash In,Sales - Restaurants,Payment INV-1202,Corner Table Cafe,583000.0,POS
+TX-0279,2025-08-14,Cash In,Sales - Hotels,Payment INV-1158,Sunrise Hotel Lagos,828000.0,Bank transfer
+TX-0280,2025-08-14,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,708000.0,Bank transfer
+TX-0281,2025-08-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0282,2025-08-18,Cash In,Sales - Supermarkets,Payment INV-1181,Kings Mart,986000.0,Bank transfer
+TX-0283,2025-08-18,Cash In,Sales - Supermarkets,Payment INV-1170,Palm Court Stores,1518000.0,Bank transfer
+TX-0284,2025-08-20,Cash In,Sales - Supermarkets,Payment INV-1180,Kings Mart,793000.0,Bank transfer
+TX-0285,2025-08-21,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,192000.0,Cash
+TX-0286,2025-08-21,Cash Out,Marketing,Social media ads and flyers,Ad platforms,234000.0,Card
+TX-0287,2025-08-21,Cash In,Sales - Restaurants,Payment INV-1204,Corner Table Cafe,533000.0,Bank transfer
+TX-0288,2025-08-21,Cash In,Sales - Restaurants,Payment INV-1193,Spice Route Kitchen,885000.0,Bank transfer
+TX-0289,2025-08-22,Cash In,Sales - Supermarkets,Payment INV-1168,Palm Court Stores,1303000.0,Bank transfer
+TX-0290,2025-08-22,Cash In,Sales - Supermarkets,Payment INV-1169,Palm Court Stores,1228000.0,Bank transfer
+TX-0291,2025-08-24,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,439000.0,Bank transfer
+TX-0292,2025-08-25,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,266000.0,Cash
+TX-0293,2025-08-25,Cash In,Sales - Hotels,Payment INV-1177,Sunrise Hotel Lagos,1255000.0,Bank transfer
+TX-0294,2025-08-26,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,1981000.0,Bank transfer
+TX-0295,2025-08-26,Cash In,Sales - Restaurants,Payment INV-1203,Corner Table Cafe,572000.0,Bank transfer
+TX-0296,2025-08-27,Cash In,Sales - Restaurants,Payment INV-1205,Corner Table Cafe,623000.0,Bank transfer
+TX-0297,2025-08-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0298,2025-08-29,Cash In,Sales - Supermarkets,Payment INV-1200,Kings Mart,791000.0,Bank transfer
+TX-0299,2025-08-31,Cash In,Sales - Supermarkets,Payment INV-1167,Greenfield Supermarket,2499000.0,Bank transfer
+TX-0300,2025-08-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,42000.0,Bank
+TX-0301,2025-08-31,Cash In,Sales - Hotels,Payment INV-1178,Sunrise Hotel Lagos,1228000.0,POS
+TX-0302,2025-09-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0303,2025-09-02,Cash In,Sales - Hotels,Payment INV-1176,Sunrise Hotel Lagos,1304000.0,Bank transfer
+TX-0304,2025-09-03,Cash In,Sales - Restaurants,Payment INV-1192,Harbour View Restaurant,1122000.0,Bank transfer
+TX-0305,2025-09-03,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2380000.0,Bank transfer
+TX-0306,2025-09-03,Cash In,Sales - Restaurants,Payment INV-1190,Harbour View Restaurant,1103000.0,Bank transfer
+TX-0307,2025-09-04,Cash In,Sales - Restaurants,Payment INV-1194,Spice Route Kitchen,799000.0,Bank transfer
+TX-0308,2025-09-04,Cash In,Sales - Restaurants,Payment INV-1195,Spice Route Kitchen,930000.0,POS
+TX-0309,2025-09-07,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,218000.0,Cash
+TX-0310,2025-09-08,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,402000.0,Bank transfer
+TX-0311,2025-09-09,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2561000.0,Bank transfer
+TX-0312,2025-09-11,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,202000.0,Cash
+TX-0313,2025-09-11,Cash In,Sales - Supermarkets,Payment INV-1166,Greenfield Supermarket,3065000.0,Bank transfer
+TX-0314,2025-09-12,Cash Out,Taxes,VAT and company tax payment,FIRS / LIRS,2710000.0,Bank transfer
+TX-0315,2025-09-14,Cash In,Sales - Supermarkets,Payment INV-1188,Palm Court Stores,1380000.0,Bank transfer
+TX-0316,2025-09-14,Cash In,Sales - Supermarkets,Payment INV-1199,Kings Mart,1004000.0,Bank transfer
+TX-0317,2025-09-14,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,658000.0,Bank transfer
+TX-0318,2025-09-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0319,2025-09-15,Cash In,Sales - Restaurants,Payment INV-1214,Harbour View Restaurant,1117000.0,Bank transfer
+TX-0320,2025-09-16,Cash In,Sales - Supermarkets,Payment INV-1189,Palm Court Stores,1234000.0,Bank transfer
+TX-0321,2025-09-17,Cash Out,Marketing,Social media ads and flyers,Ad platforms,165000.0,Card
+TX-0322,2025-09-18,Cash In,Sales - Restaurants,Payment INV-1191,Harbour View Restaurant,1162000.0,Bank transfer
+TX-0323,2025-09-20,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,201000.0,Cash
+TX-0324,2025-09-20,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2326000.0,Bank transfer
+TX-0325,2025-09-23,Cash In,Sales - Supermarkets,Payment INV-1186,Greenfield Supermarket,3816000.0,Bank transfer
+TX-0326,2025-09-24,Cash In,Sales - Hotels,Payment INV-1198,Sunrise Hotel Lagos,1112000.0,Bank transfer
+TX-0327,2025-09-24,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,245000.0,Cash
+TX-0328,2025-09-25,Cash In,Sales - Restaurants,Payment INV-1227,Corner Table Cafe,1306000.0,Bank transfer
+TX-0329,2025-09-25,Cash In,Sales - Restaurants,Payment INV-1218,Spice Route Kitchen,688000.0,Bank transfer
+TX-0330,2025-09-26,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2065000.0,Bank transfer
+TX-0331,2025-09-26,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,1941000.0,Bank transfer
+TX-0332,2025-09-27,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2404000.0,Bank transfer
+TX-0333,2025-09-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0334,2025-09-30,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,60000.0,Bank
+TX-0335,2025-10-01,Cash In,Sales - Supermarkets,Payment INV-1201,Kings Mart,894000.0,Bank transfer
+TX-0336,2025-10-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0337,2025-10-02,Cash In,Sales - Restaurants,Payment INV-1213,Harbour View Restaurant,1288000.0,Bank transfer
+TX-0338,2025-10-02,Cash In,Sales - Restaurants,Payment INV-1215,Harbour View Restaurant,1120000.0,POS
+TX-0339,2025-10-04,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,280000.0,Cash
+TX-0340,2025-10-04,Cash In,Sales - Restaurants,Payment INV-1216,Spice Route Kitchen,717000.0,POS
+TX-0341,2025-10-05,Cash In,Sales - Supermarkets,Payment INV-1187,Palm Court Stores,1575000.0,Bank transfer
+TX-0342,2025-10-07,Cash In,Sales - Restaurants,Payment INV-1226,Corner Table Cafe,1249000.0,Bank transfer
+TX-0343,2025-10-08,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,716000.0,Bank transfer
+TX-0344,2025-10-08,Cash In,Sales - Supermarkets,Payment INV-1185,Greenfield Supermarket,4199000.0,Bank transfer
+TX-0345,2025-10-09,Cash In,Sales - Supermarkets,Payment INV-1223,Kings Mart,853000.0,POS
+TX-0346,2025-10-10,Cash In,Sales - Restaurants,Payment INV-1219,Spice Route Kitchen,815000.0,POS
+TX-0347,2025-10-11,Cash In,Sales - Hotels,Payment INV-1197,Sunrise Hotel Lagos,1412000.0,Bank transfer
+TX-0348,2025-10-12,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,464000.0,Bank transfer
+TX-0349,2025-10-14,Cash In,Sales - Restaurants,Payment INV-1217,Spice Route Kitchen,770000.0,Bank transfer
+TX-0350,2025-10-14,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2424000.0,Bank transfer
+TX-0351,2025-10-15,Cash In,Sales - Supermarkets,Payment INV-1209,Greenfield Supermarket,2021000.0,Bank transfer
+TX-0352,2025-10-15,Cash In,Sales - Hotels,Payment INV-1196,Sunrise Hotel Lagos,1196000.0,POS
+TX-0353,2025-10-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0354,2025-10-16,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,200000.0,Cash
+TX-0355,2025-10-18,Cash In,Sales - Supermarkets,Payment INV-1225,Kings Mart,992000.0,Bank transfer
+TX-0356,2025-10-18,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2589000.0,Bank transfer
+TX-0357,2025-10-21,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2554000.0,Bank transfer
+TX-0358,2025-10-21,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,301000.0,Cash
+TX-0359,2025-10-21,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2603000.0,Bank transfer
+TX-0360,2025-10-22,Cash In,Sales - Supermarkets,Payment INV-1208,Greenfield Supermarket,2081000.0,Bank transfer
+TX-0361,2025-10-22,Cash In,Sales - Supermarkets,Payment INV-1211,Palm Court Stores,1610000.0,Bank transfer
+TX-0362,2025-10-22,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,246000.0,Cash
+TX-0363,2025-10-23,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2388000.0,Bank transfer
+TX-0364,2025-10-25,Cash Out,Marketing,Social media ads and flyers,Ad platforms,192000.0,Card
+TX-0365,2025-10-25,Cash In,Sales - Supermarkets,Payment INV-1210,Palm Court Stores,1637000.0,Bank transfer
+TX-0366,2025-10-26,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2362000.0,Bank transfer
+TX-0367,2025-10-26,Cash In,Sales - Restaurants,Payment INV-1244,Corner Table Cafe,664000.0,Bank transfer
+TX-0368,2025-10-27,Cash In,Sales - Restaurants,Payment INV-1234,Harbour View Restaurant,1182000.0,Bank transfer
+TX-0369,2025-10-28,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2323000.0,Bank transfer
+TX-0370,2025-10-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0371,2025-10-28,Cash In,Sales - Supermarkets,Payment INV-1224,Kings Mart,852000.0,POS
+TX-0372,2025-10-29,Cash In,Sales - Supermarkets,Payment INV-1243,Kings Mart,1436000.0,Bank transfer
+TX-0373,2025-10-29,Cash In,Sales - Restaurants,Payment INV-1245,Corner Table Cafe,833000.0,Bank transfer
+TX-0374,2025-10-30,Cash In,Sales - Restaurants,Payment INV-1236,Spice Route Kitchen,1008000.0,Bank transfer
+TX-0375,2025-10-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,89000.0,Bank
+TX-0376,2025-10-31,Cash In,Sales - Restaurants,Payment INV-1237,Spice Route Kitchen,814000.0,Bank transfer
+TX-0377,2025-11-01,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2289000.0,Bank transfer
+TX-0378,2025-11-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0379,2025-11-01,Cash In,Sales - Supermarkets,Payment INV-1212,Palm Court Stores,1596000.0,Bank transfer
+TX-0380,2025-11-02,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,3266000.0,Bank transfer
+TX-0381,2025-11-02,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,224000.0,Cash
+TX-0382,2025-11-05,Cash In,Sales - Hotels,Payment INV-1221,Sunrise Hotel Lagos,1503000.0,Bank transfer
+TX-0383,2025-11-05,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,249000.0,Cash
+TX-0384,2025-11-07,Cash In,Sales - Hotels,Payment INV-1222,Sunrise Hotel Lagos,1359000.0,POS
+TX-0385,2025-11-08,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,185000.0,Cash
+TX-0386,2025-11-08,Cash Out,Marketing,Social media ads and flyers,Ad platforms,593000.0,Card
+TX-0387,2025-11-08,Cash In,Sales - Supermarkets,Payment INV-1207,Greenfield Supermarket,2018000.0,Bank transfer
+TX-0388,2025-11-08,Cash In,Sales - Supermarkets,Payment INV-1206,Greenfield Supermarket,2037000.0,Bank transfer
+TX-0389,2025-11-09,Cash In,Sales - Restaurants,Payment INV-1235,Harbour View Restaurant,1062000.0,Bank transfer
+TX-0390,2025-11-09,Cash In,Sales - Restaurants,Payment INV-1246,Corner Table Cafe,724000.0,Bank transfer
+TX-0391,2025-11-12,Cash In,Sales - Supermarkets,Payment INV-1228,Greenfield Supermarket,3970000.0,Bank transfer
+TX-0392,2025-11-12,Cash In,Sales - Supermarkets,Payment INV-1231,Palm Court Stores,1681000.0,Bank transfer
+TX-0393,2025-11-14,Cash In,Sales - Restaurants,Payment INV-1238,Spice Route Kitchen,1073000.0,Bank transfer
+TX-0394,2025-11-14,Cash In,Sales - Hotels,Payment INV-1220,Sunrise Hotel Lagos,1221000.0,Bank transfer
+TX-0395,2025-11-14,Cash In,Sales - Supermarkets,Payment INV-1230,Palm Court Stores,1497000.0,Bank transfer
+TX-0396,2025-11-14,Cash In,Sales - Restaurants,Payment INV-1233,Harbour View Restaurant,1030000.0,POS
+TX-0397,2025-11-15,Cash In,Sales - Supermarkets,Payment INV-1242,Kings Mart,1579000.0,Bank transfer
+TX-0398,2025-11-15,Cash In,Sales - Supermarkets,Payment INV-1229,Greenfield Supermarket,3944000.0,Bank transfer
+TX-0399,2025-11-15,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,185000.0,Cash
+TX-0400,2025-11-15,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,3135000.0,Bank transfer
+TX-0401,2025-11-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0402,2025-11-17,Cash In,Sales - Restaurants,Payment INV-1266,Corner Table Cafe,1422000.0,Bank transfer
+TX-0403,2025-11-17,Cash In,Sales - Restaurants,Payment INV-1267,Corner Table Cafe,1224000.0,Bank transfer
+TX-0404,2025-11-19,Cash In,Sales - Hotels,Payment INV-1240,Sunrise Hotel Lagos,1238000.0,Bank transfer
+TX-0405,2025-11-20,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,762000.0,Bank transfer
+TX-0406,2025-11-21,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2620000.0,Bank transfer
+TX-0407,2025-11-21,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,562000.0,Bank transfer
+TX-0408,2025-11-21,Cash In,Sales - Restaurants,Payment INV-1254,Harbour View Restaurant,866000.0,Bank transfer
+TX-0409,2025-11-24,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2898000.0,Bank transfer
+TX-0410,2025-11-25,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,3175000.0,Bank transfer
+TX-0411,2025-11-25,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2285000.0,Bank transfer
+TX-0412,2025-11-25,Cash In,Sales - Restaurants,Payment INV-1252,Harbour View Restaurant,917000.0,Bank transfer
+TX-0413,2025-11-27,Cash In,Sales - Supermarkets,Payment INV-1232,Palm Court Stores,1463000.0,Bank transfer
+TX-0414,2025-11-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0415,2025-11-30,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,88000.0,Bank
+TX-0416,2025-11-30,Cash In,Sales - Supermarkets,Payment INV-1265,Kings Mart,1188000.0,Bank transfer
+TX-0417,2025-12-01,Cash In,Sales - Supermarkets,Payment INV-1263,Kings Mart,1245000.0,Bank transfer
+TX-0418,2025-12-01,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,290000.0,Cash
+TX-0419,2025-12-01,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,3181000.0,Bank transfer
+TX-0420,2025-12-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1250000.0,Bank transfer
+TX-0421,2025-12-01,Cash In,Sales - Restaurants,Payment INV-1257,Spice Route Kitchen,947000.0,Bank transfer
+TX-0422,2025-12-02,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,233000.0,Cash
+TX-0423,2025-12-05,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,3025000.0,Bank transfer
+TX-0424,2025-12-05,Cash In,Sales - Restaurants,Payment INV-1258,Spice Route Kitchen,1161000.0,POS
+TX-0425,2025-12-06,Cash In,Sales - Restaurants,Payment INV-1255,Harbour View Restaurant,895000.0,Bank transfer
+TX-0426,2025-12-08,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,786000.0,Bank transfer
+TX-0427,2025-12-10,Cash In,Sales - Restaurants,Payment INV-1256,Spice Route Kitchen,1137000.0,Bank transfer
+TX-0428,2025-12-11,Cash In,Sales - Supermarkets,Payment INV-1264,Kings Mart,1232000.0,Bank transfer
+TX-0429,2025-12-13,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,3533000.0,Bank transfer
+TX-0430,2025-12-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0431,2025-12-16,Cash In,Sales - Hotels,Payment INV-1239,Sunrise Hotel Lagos,1174000.0,Bank transfer
+TX-0432,2025-12-16,Cash In,Sales - Hotels,Payment INV-1241,Sunrise Hotel Lagos,1404000.0,Bank transfer
+TX-0433,2025-12-17,Cash In,Sales - Restaurants,Payment INV-1275,Harbour View Restaurant,1082000.0,Bank transfer
+TX-0434,2025-12-17,Cash In,Sales - Supermarkets,Payment INV-1249,Palm Court Stores,1861000.0,Bank transfer
+TX-0435,2025-12-19,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2548000.0,Bank transfer
+TX-0436,2025-12-20,Cash In,Sales - Restaurants,Payment INV-1253,Harbour View Restaurant,910000.0,Bank transfer
+TX-0437,2025-12-21,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,278000.0,Cash
+TX-0438,2025-12-21,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2712000.0,Bank transfer
+TX-0439,2025-12-21,Cash In,Sales - Restaurants,Payment INV-1288,Corner Table Cafe,1052000.0,Bank transfer
+TX-0440,2025-12-21,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,607000.0,Bank transfer
+TX-0441,2025-12-22,Cash In,Sales - Supermarkets,Payment INV-1251,Palm Court Stores,1539000.0,Bank transfer
+TX-0442,2025-12-22,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,292000.0,Cash
+TX-0443,2025-12-22,Cash Out,Marketing,Social media ads and flyers,Ad platforms,432000.0,Card
+TX-0444,2025-12-23,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,3424000.0,Bank transfer
+TX-0445,2025-12-25,Cash In,Sales - Restaurants,Payment INV-1279,Spice Route Kitchen,1029000.0,Bank transfer
+TX-0446,2025-12-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),5400000.0,Bank transfer
+TX-0447,2025-12-28,Cash In,Sales - Supermarkets,Payment INV-1248,Greenfield Supermarket,5533000.0,Bank transfer
+TX-0448,2025-12-29,Cash In,Sales - Supermarkets,Payment INV-1250,Palm Court Stores,1925000.0,Bank transfer
+TX-0449,2025-12-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,55000.0,Bank
+TX-0450,2025-12-31,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,3105000.0,Bank transfer
+TX-0451,2026-01-01,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,1834000.0,Bank transfer
+TX-0452,2026-01-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1400000.0,Bank transfer
+TX-0453,2026-01-01,Cash In,Sales - Hotels,Payment INV-1260,Sunrise Hotel Lagos,1128000.0,Bank transfer
+TX-0454,2026-01-01,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,376000.0,Cash
+TX-0455,2026-01-03,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,1760000.0,Bank transfer
+TX-0456,2026-01-04,Cash In,Sales - Restaurants,Payment INV-1287,Corner Table Cafe,1130000.0,Bank transfer
+TX-0457,2026-01-05,Cash In,Sales - Restaurants,Payment INV-1289,Corner Table Cafe,973000.0,Bank transfer
+TX-0458,2026-01-05,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,367000.0,Cash
+TX-0459,2026-01-05,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,1686000.0,Bank transfer
+TX-0460,2026-01-06,Cash In,Sales - Hotels,Payment INV-1262,Sunrise Hotel Lagos,1024000.0,Bank transfer
+TX-0461,2026-01-06,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,1633000.0,Bank transfer
+TX-0462,2026-01-07,Cash In,Sales - Supermarkets,Payment INV-1286,Kings Mart,1193000.0,Bank transfer
+TX-0463,2026-01-07,Cash In,Sales - Supermarkets,Payment INV-1247,Greenfield Supermarket,4376000.0,Bank transfer
+TX-0464,2026-01-08,Cash In,Sales - Supermarkets,Payment INV-1284,Kings Mart,1163000.0,Bank transfer
+TX-0465,2026-01-08,Cash In,Sales - Hotels,Payment INV-1261,Sunrise Hotel Lagos,1021000.0,Bank transfer
+TX-0466,2026-01-09,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,403000.0,Bank transfer
+TX-0467,2026-01-09,Cash Out,Marketing,Social media ads and flyers,Ad platforms,187000.0,Card
+TX-0468,2026-01-10,Cash In,Sales - Supermarkets,Payment INV-1285,Kings Mart,1068000.0,Bank transfer
+TX-0469,2026-01-10,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,1639000.0,Bank transfer
+TX-0470,2026-01-10,Cash In,Sales - Restaurants,Payment INV-1278,Spice Route Kitchen,950000.0,POS
+TX-0471,2026-01-12,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,744000.0,Bank transfer
+TX-0472,2026-01-12,Cash In,Sales - Supermarkets,Payment INV-1269,Greenfield Supermarket,5305000.0,Bank transfer
+TX-0473,2026-01-13,Cash In,Sales - Supermarkets,Payment INV-1270,Palm Court Stores,2558000.0,POS
+TX-0474,2026-01-13,Cash In,Sales - Restaurants,Payment INV-1273,Harbour View Restaurant,975000.0,Bank transfer
+TX-0475,2026-01-14,Cash In,Sales - Restaurants,Payment INV-1277,Spice Route Kitchen,924000.0,Bank transfer
+TX-0476,2026-01-14,Cash In,Sales - Restaurants,Payment INV-1308,Corner Table Cafe,572000.0,Bank transfer
+TX-0477,2026-01-14,Cash In,Sales - Restaurants,Payment INV-1276,Spice Route Kitchen,917000.0,Bank transfer
+TX-0478,2026-01-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0479,2026-01-16,Cash In,Sales - Restaurants,Payment INV-1272,Harbour View Restaurant,1263000.0,Bank transfer
+TX-0480,2026-01-17,Cash Out,Insurance,Annual stock and vehicle insurance,Insurer,3200000.0,Bank transfer
+TX-0481,2026-01-17,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,295000.0,Cash
+TX-0482,2026-01-18,Cash In,Sales - Hotels,Payment INV-1259,Sunrise Hotel Lagos,1095000.0,Bank transfer
+TX-0483,2026-01-19,Cash In,Sales - Restaurants,Payment INV-1306,Corner Table Cafe,628000.0,Bank transfer
+TX-0484,2026-01-20,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2054000.0,Bank transfer
+TX-0485,2026-01-21,Cash In,Sales - Restaurants,Payment INV-1297,Harbour View Restaurant,834000.0,Bank transfer
+TX-0486,2026-01-21,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,237000.0,Cash
+TX-0487,2026-01-23,Cash In,Sales - Restaurants,Payment INV-1274,Harbour View Restaurant,958000.0,Bank transfer
+TX-0488,2026-01-23,Cash In,Sales - Hotels,Payment INV-1280,Sunrise Hotel Lagos,1365000.0,Bank transfer
+TX-0489,2026-01-25,Cash In,Sales - Restaurants,Payment INV-1307,Corner Table Cafe,628000.0,Bank transfer
+TX-0490,2026-01-25,Cash In,Sales - Supermarkets,Payment INV-1304,Kings Mart,1317000.0,Bank transfer
+TX-0491,2026-01-25,Cash In,Sales - Restaurants,Payment INV-1300,Spice Route Kitchen,730000.0,Bank transfer
+TX-0492,2026-01-26,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,1944000.0,Bank transfer
+TX-0493,2026-01-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),6000000.0,Bank transfer
+TX-0494,2026-01-29,Cash In,Sales - Supermarkets,Payment INV-1268,Greenfield Supermarket,6207000.0,Bank transfer
+TX-0495,2026-01-30,Cash In,Sales - Restaurants,Payment INV-1296,Harbour View Restaurant,899000.0,POS
+TX-0496,2026-01-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,87000.0,Bank
+TX-0497,2026-02-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1400000.0,Bank transfer
+TX-0498,2026-02-01,Cash In,Sales - Restaurants,Payment INV-1299,Spice Route Kitchen,707000.0,Bank transfer
+TX-0499,2026-02-02,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2353000.0,Bank transfer
+TX-0500,2026-02-03,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2480000.0,Bank transfer
+TX-0501,2026-02-04,Cash In,Sales - Supermarkets,Payment INV-1305,Kings Mart,1299000.0,POS
+TX-0502,2026-02-04,Cash In,Sales - Restaurants,Payment INV-1301,Spice Route Kitchen,875000.0,Bank transfer
+TX-0503,2026-02-05,Cash In,Sales - Hotels,Payment INV-1282,Sunrise Hotel Lagos,1440000.0,Bank transfer
+TX-0504,2026-02-05,Cash In,Sales - Supermarkets,Payment INV-1294,Palm Court Stores,1932000.0,POS
+TX-0505,2026-02-06,Cash In,Sales - Supermarkets,Payment INV-1271,Palm Court Stores,2697000.0,Bank transfer
+TX-0506,2026-02-06,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2603000.0,Bank transfer
+TX-0507,2026-02-06,Cash In,Sales - Hotels,Payment INV-1281,Sunrise Hotel Lagos,1148000.0,Bank transfer
+TX-0508,2026-02-07,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,245000.0,Cash
+TX-0509,2026-02-07,Cash Out,Marketing,Social media ads and flyers,Ad platforms,290000.0,Card
+TX-0510,2026-02-07,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,254000.0,Cash
+TX-0511,2026-02-09,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2112000.0,Bank transfer
+TX-0512,2026-02-09,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2486000.0,Bank transfer
+TX-0513,2026-02-09,Cash In,Sales - Hotels,Payment INV-1283,Sunrise Hotel Lagos,1213000.0,Bank transfer
+TX-0514,2026-02-10,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,328000.0,Bank transfer
+TX-0515,2026-02-12,Cash In,Sales - Restaurants,Payment INV-1298,Harbour View Restaurant,897000.0,Bank transfer
+TX-0516,2026-02-12,Cash In,Sales - Restaurants,Payment INV-1333,Corner Table Cafe,438000.0,POS
+TX-0517,2026-02-13,Cash In,Sales - Supermarkets,Payment INV-1295,Palm Court Stores,2050000.0,Bank transfer
+TX-0518,2026-02-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0519,2026-02-16,Cash In,Sales - Restaurants,Payment INV-1320,Harbour View Restaurant,722000.0,Bank transfer
+TX-0520,2026-02-19,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,762000.0,Bank transfer
+TX-0521,2026-02-19,Cash In,Sales - Hotels,Payment INV-1303,Sunrise Hotel Lagos,1614000.0,Bank transfer
+TX-0522,2026-02-20,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2196000.0,Bank transfer
+TX-0523,2026-02-23,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,308000.0,Cash
+TX-0524,2026-02-23,Cash In,Sales - Restaurants,Payment INV-1330,Corner Table Cafe,427000.0,POS
+TX-0525,2026-02-24,Cash In,Sales - Restaurants,Payment INV-1321,Spice Route Kitchen,568000.0,Bank transfer
+TX-0526,2026-02-24,Cash In,Sales - Restaurants,Payment INV-1332,Corner Table Cafe,439000.0,Bank transfer
+TX-0527,2026-02-26,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,292000.0,Cash
+TX-0528,2026-02-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),6000000.0,Bank transfer
+TX-0529,2026-02-28,Cash In,Sales - Restaurants,Payment INV-1323,Spice Route Kitchen,522000.0,Bank transfer
+TX-0530,2026-02-28,Cash In,Sales - Restaurants,Payment INV-1324,Spice Route Kitchen,668000.0,Bank transfer
+TX-0531,2026-02-28,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,82000.0,Bank
+TX-0532,2026-03-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1400000.0,Bank transfer
+TX-0533,2026-03-01,Cash In,Sales - Restaurants,Payment INV-1322,Spice Route Kitchen,525000.0,Bank transfer
+TX-0534,2026-03-02,Cash In,Sales - Supermarkets,Payment INV-1327,Kings Mart,700000.0,Bank transfer
+TX-0535,2026-03-03,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2522000.0,Bank transfer
+TX-0536,2026-03-03,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,1782000.0,Bank transfer
+TX-0537,2026-03-03,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2045000.0,Bank transfer
+TX-0538,2026-03-04,Cash In,Sales - Restaurants,Payment INV-1331,Corner Table Cafe,497000.0,POS
+TX-0539,2026-03-07,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,662000.0,Bank transfer
+TX-0540,2026-03-08,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,333000.0,Cash
+TX-0541,2026-03-08,Cash In,Sales - Restaurants,Payment INV-1318,Harbour View Restaurant,670000.0,Bank transfer
+TX-0542,2026-03-08,Cash In,Sales - Restaurants,Payment INV-1319,Harbour View Restaurant,793000.0,Bank transfer
+TX-0543,2026-03-08,Cash In,Sales - Supermarkets,Payment INV-1329,Kings Mart,789000.0,Bank transfer
+TX-0544,2026-03-09,Cash In,Sales - Restaurants,Payment INV-1317,Harbour View Restaurant,623000.0,Bank transfer
+TX-0545,2026-03-10,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,389000.0,Bank transfer
+TX-0546,2026-03-12,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,389000.0,Cash
+TX-0547,2026-03-12,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,355000.0,Cash
+TX-0548,2026-03-12,Cash In,Sales - Supermarkets,Payment INV-1315,Palm Court Stores,893000.0,Bank transfer
+TX-0549,2026-03-12,Cash Out,Equipment,Second delivery van,Auto dealer,14000000.0,Bank transfer
+TX-0550,2026-03-13,Cash In,Sales - Supermarkets,Payment INV-1328,Kings Mart,831000.0,Bank transfer
+TX-0551,2026-03-15,Cash Out,Taxes,VAT and company tax payment,FIRS / LIRS,2770000.0,Bank transfer
+TX-0552,2026-03-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0553,2026-03-16,Cash In,Sales - Supermarkets,Payment INV-1290,Greenfield Supermarket,1951000.0,Bank transfer
+TX-0554,2026-03-20,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2015000.0,Bank transfer
+TX-0555,2026-03-20,Cash In,Sales - Restaurants,Payment INV-1341,Harbour View Restaurant,1751000.0,Bank transfer
+TX-0556,2026-03-20,Cash In,Sales - Restaurants,Payment INV-1352,Corner Table Cafe,586000.0,Bank transfer
+TX-0557,2026-03-21,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,248000.0,Cash
+TX-0558,2026-03-23,Cash Out,Marketing,Social media ads and flyers,Ad platforms,321000.0,Card
+TX-0559,2026-03-23,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2508000.0,Bank transfer
+TX-0560,2026-03-23,Cash In,Sales - Supermarkets,Payment INV-1350,Kings Mart,930000.0,POS
+TX-0561,2026-03-24,Cash In,Sales - Hotels,Payment INV-1302,Sunrise Hotel Lagos,1590000.0,Bank transfer
+TX-0562,2026-03-25,Cash In,Sales - Restaurants,Payment INV-1351,Corner Table Cafe,734000.0,Bank transfer
+TX-0563,2026-03-26,Cash In,Sales - Supermarkets,Payment INV-1316,Palm Court Stores,833000.0,Bank transfer
+TX-0564,2026-03-26,Cash In,Sales - Supermarkets,Payment INV-1314,Palm Court Stores,1070000.0,Bank transfer
+TX-0565,2026-03-26,Cash In,Sales - Supermarkets,Payment INV-1313,Palm Court Stores,918000.0,POS
+TX-0566,2026-03-27,Cash In,Sales - Restaurants,Payment INV-1343,Spice Route Kitchen,771000.0,Bank transfer
+TX-0567,2026-03-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),6000000.0,Bank transfer
+TX-0568,2026-03-29,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2129000.0,Bank transfer
+TX-0569,2026-03-31,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,1955000.0,Bank transfer
+TX-0570,2026-03-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,42000.0,Bank
+TX-0571,2026-04-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1400000.0,Bank transfer
+TX-0572,2026-04-03,Cash In,Sales - Supermarkets,Payment INV-1291,Greenfield Supermarket,1867000.0,Bank transfer
+TX-0573,2026-04-03,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,255000.0,Cash
+TX-0574,2026-04-04,Cash In,Sales - Restaurants,Payment INV-1344,Spice Route Kitchen,980000.0,Bank transfer
+TX-0575,2026-04-04,Cash In,Sales - Restaurants,Payment INV-1353,Corner Table Cafe,599000.0,Bank transfer
+TX-0576,2026-04-05,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,362000.0,Bank transfer
+TX-0577,2026-04-05,Cash In,Sales - Supermarkets,Payment INV-1338,Palm Court Stores,1563000.0,Bank transfer
+TX-0578,2026-04-06,Cash In,Sales - Supermarkets,Payment INV-1337,Palm Court Stores,1242000.0,Bank transfer
+TX-0579,2026-04-07,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2764000.0,Bank transfer
+TX-0580,2026-04-08,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2063000.0,Bank transfer
+TX-0581,2026-04-09,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2676000.0,Bank transfer
+TX-0582,2026-04-09,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,898000.0,Bank transfer
+TX-0583,2026-04-09,Cash In,Sales - Restaurants,Payment INV-1340,Harbour View Restaurant,1399000.0,Bank transfer
+TX-0584,2026-04-09,Cash In,Sales - Supermarkets,Payment INV-1349,Kings Mart,844000.0,Bank transfer
+TX-0585,2026-04-10,Cash In,Sales - Restaurants,Payment INV-1371,Corner Table Cafe,586000.0,Bank transfer
+TX-0586,2026-04-10,Cash In,Sales - Supermarkets,Payment INV-1292,Greenfield Supermarket,1864000.0,Bank transfer
+TX-0587,2026-04-12,Cash In,Sales - Restaurants,Payment INV-1372,Corner Table Cafe,594000.0,Bank transfer
+TX-0588,2026-04-12,Cash In,Sales - Restaurants,Payment INV-1342,Spice Route Kitchen,898000.0,Bank transfer
+TX-0589,2026-04-13,Cash Out,Marketing,Social media ads and flyers,Ad platforms,260000.0,Card
+TX-0590,2026-04-13,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,295000.0,Cash
+TX-0591,2026-04-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0592,2026-04-15,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2481000.0,Bank transfer
+TX-0593,2026-04-17,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2020000.0,Bank transfer
+TX-0594,2026-04-18,Cash In,Sales - Restaurants,Payment INV-1364,Spice Route Kitchen,854000.0,Bank transfer
+TX-0595,2026-04-20,Cash In,Sales - Supermarkets,Payment INV-1348,Kings Mart,839000.0,Bank transfer
+TX-0596,2026-04-22,Cash In,Sales - Supermarkets,Payment INV-1309,Greenfield Supermarket,1817000.0,Bank transfer
+TX-0597,2026-04-23,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,274000.0,Cash
+TX-0598,2026-04-25,Cash In,Sales - Supermarkets,Payment INV-1293,Greenfield Supermarket,1722000.0,Bank transfer
+TX-0599,2026-04-25,Cash In,Sales - Hotels,Payment INV-1326,Sunrise Hotel Lagos,1819000.0,Bank transfer
+TX-0600,2026-04-28,Cash In,Sales - Supermarkets,Payment INV-1370,Kings Mart,1378000.0,Bank transfer
+TX-0601,2026-04-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),6000000.0,Bank transfer
+TX-0602,2026-04-29,Cash In,Sales - Supermarkets,Payment INV-1311,Greenfield Supermarket,1708000.0,Bank transfer
+TX-0603,2026-04-30,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,312000.0,Cash
+TX-0604,2026-04-30,Cash In,Sales - Restaurants,Payment INV-1360,Harbour View Restaurant,1799000.0,Bank transfer
+TX-0605,2026-04-30,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2708000.0,Bank transfer
+TX-0606,2026-04-30,Cash In,Sales - Restaurants,Payment INV-1362,Spice Route Kitchen,845000.0,Bank transfer
+TX-0607,2026-04-30,Cash In,Sales - Restaurants,Payment INV-1363,Spice Route Kitchen,1011000.0,Bank transfer
+TX-0608,2026-04-30,Cash In,Sales - Hotels,Payment INV-1325,Sunrise Hotel Lagos,1692000.0,POS
+TX-0609,2026-04-30,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,46000.0,Bank
+TX-0610,2026-04-30,Cash In,Sales - Supermarkets,Payment INV-1369,Kings Mart,1579000.0,Bank transfer
+TX-0611,2026-05-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1400000.0,Bank transfer
+TX-0612,2026-05-03,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,3095000.0,Bank transfer
+TX-0613,2026-05-04,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2435000.0,Bank transfer
+TX-0614,2026-05-04,Cash In,Sales - Supermarkets,Payment INV-1357,Palm Court Stores,1060000.0,Bank transfer
+TX-0615,2026-05-05,Cash In,Sales - Supermarkets,Payment INV-1339,Palm Court Stores,1241000.0,Bank transfer
+TX-0616,2026-05-07,Cash Out,Marketing,Social media ads and flyers,Ad platforms,183000.0,Card
+TX-0617,2026-05-07,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2430000.0,Bank transfer
+TX-0618,2026-05-07,Cash In,Sales - Restaurants,Payment INV-1374,Corner Table Cafe,484000.0,Bank transfer
+TX-0619,2026-05-10,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,310000.0,Cash
+TX-0620,2026-05-10,Cash In,Sales - Supermarkets,Payment INV-1310,Greenfield Supermarket,1708000.0,Bank transfer
+TX-0621,2026-05-11,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,373000.0,Bank transfer
+TX-0622,2026-05-11,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2900000.0,Bank transfer
+TX-0623,2026-05-12,Cash In,Sales - Restaurants,Payment INV-1392,Corner Table Cafe,798000.0,POS
+TX-0624,2026-05-13,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,309000.0,Cash
+TX-0625,2026-05-14,Cash In,Sales - Restaurants,Payment INV-1361,Harbour View Restaurant,1858000.0,Bank transfer
+TX-0626,2026-05-14,Cash In,Sales - Restaurants,Payment INV-1373,Corner Table Cafe,615000.0,Bank transfer
+TX-0627,2026-05-14,Cash In,Sales - Hotels,Payment INV-1347,Sunrise Hotel Lagos,1120000.0,Bank transfer
+TX-0628,2026-05-14,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,893000.0,Bank transfer
+TX-0629,2026-05-15,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,258000.0,Cash
+TX-0630,2026-05-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0631,2026-05-16,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2761000.0,Bank transfer
+TX-0632,2026-05-19,Cash In,Sales - Hotels,Payment INV-1346,Sunrise Hotel Lagos,1337000.0,Bank transfer
+TX-0633,2026-05-21,Cash In,Sales - Hotels,Payment INV-1368,Sunrise Hotel Lagos,895000.0,Bank transfer
+TX-0634,2026-05-21,Cash In,Sales - Restaurants,Payment INV-1384,Spice Route Kitchen,754000.0,POS
+TX-0635,2026-05-21,Cash In,Sales - Supermarkets,Payment INV-1358,Palm Court Stores,1000000.0,Bank transfer
+TX-0636,2026-05-23,Cash In,Sales - Restaurants,Payment INV-1386,Spice Route Kitchen,751000.0,Bank transfer
+TX-0637,2026-05-24,Cash In,Sales - Supermarkets,Payment INV-1312,Greenfield Supermarket,2044000.0,Bank transfer
+TX-0638,2026-05-25,Cash In,Sales - Hotels,Payment INV-1366,Sunrise Hotel Lagos,1040000.0,Bank transfer
+TX-0639,2026-05-26,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,363000.0,Cash
+TX-0640,2026-05-27,Cash In,Sales - Supermarkets,Payment INV-1359,Palm Court Stores,1256000.0,Bank transfer
+TX-0641,2026-05-27,Cash In,Sales - Hotels,Payment INV-1365,Sunrise Hotel Lagos,858000.0,Bank transfer
+TX-0642,2026-05-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),6000000.0,Bank transfer
+TX-0643,2026-05-28,Cash In,Sales - Restaurants,Payment INV-1385,Spice Route Kitchen,843000.0,Bank transfer
+TX-0644,2026-05-29,Cash In,Sales - Supermarkets,Payment INV-1336,Greenfield Supermarket,2913000.0,Bank transfer
+TX-0645,2026-05-29,Cash In,Sales - Supermarkets,Payment INV-1335,Greenfield Supermarket,2709000.0,POS
+TX-0646,2026-05-29,Cash In,Sales - Supermarkets,Payment INV-1390,Kings Mart,1423000.0,Bank transfer
+TX-0647,2026-05-30,Cash In,Sales - Hotels,Payment INV-1345,Sunrise Hotel Lagos,1196000.0,Bank transfer
+TX-0648,2026-05-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,78000.0,Bank
+TX-0649,2026-05-31,Cash In,Sales - Restaurants,Payment INV-1387,Spice Route Kitchen,851000.0,Bank transfer
+TX-0650,2026-06-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1400000.0,Bank transfer
+TX-0651,2026-06-02,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,316000.0,Cash
+TX-0652,2026-06-02,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2942000.0,Bank transfer
+TX-0653,2026-06-03,Cash In,Sales - Supermarkets,Payment INV-1356,Palm Court Stores,1170000.0,Bank transfer
+TX-0654,2026-06-04,Cash In,Other Income,Sale of old van,Private buyer,1800000.0,Bank transfer
+TX-0655,2026-06-04,Cash In,Sales - Restaurants,Payment INV-1393,Corner Table Cafe,919000.0,Bank transfer
+TX-0656,2026-06-05,Cash In,Sales - Hotels,Payment INV-1367,Sunrise Hotel Lagos,947000.0,Bank transfer
+TX-0657,2026-06-05,Cash Out,Marketing,Social media ads and flyers,Ad platforms,289000.0,Card
+TX-0658,2026-06-05,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2405000.0,Bank transfer
+TX-0659,2026-06-08,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,313000.0,Cash
+TX-0660,2026-06-09,Cash In,Sales - Restaurants,Payment INV-1383,Harbour View Restaurant,1354000.0,POS
+TX-0661,2026-06-09,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,262000.0,Cash
+TX-0662,2026-06-09,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2619000.0,Bank transfer
+TX-0663,2026-06-10,Cash In,Sales - Restaurants,Payment INV-1394,Corner Table Cafe,831000.0,Bank transfer
+TX-0664,2026-06-10,Cash In,Sales - Restaurants,Payment INV-1381,Harbour View Restaurant,1155000.0,Bank transfer
+TX-0665,2026-06-11,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2455000.0,Bank transfer
+TX-0666,2026-06-14,Cash In,Sales - Restaurants,Payment INV-1382,Harbour View Restaurant,1288000.0,Bank transfer
+TX-0667,2026-06-14,Cash In,Sales - Supermarkets,Payment INV-1380,Palm Court Stores,1203000.0,Bank transfer
+TX-0668,2026-06-14,Cash In,Sales - Supermarkets,Payment INV-1379,Palm Court Stores,1202000.0,Bank transfer
+TX-0669,2026-06-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0670,2026-06-15,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,861000.0,Bank transfer
+TX-0671,2026-06-16,Cash In,Sales - Supermarkets,Payment INV-1377,Palm Court Stores,1162000.0,Bank transfer
+TX-0672,2026-06-17,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,255000.0,Cash
+TX-0673,2026-06-17,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2542000.0,Bank transfer
+TX-0674,2026-06-19,Cash In,Sales - Supermarkets,Payment INV-1391,Kings Mart,1504000.0,Bank transfer
+TX-0675,2026-06-19,Cash In,Sales - Hotels,Payment INV-1388,Sunrise Hotel Lagos,1839000.0,Bank transfer
+TX-0676,2026-06-21,Cash In,Sales - Restaurants,Payment INV-1403,Harbour View Restaurant,1266000.0,Bank transfer
+TX-0677,2026-06-23,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,472000.0,Bank transfer
+TX-0678,2026-06-23,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2174000.0,Bank transfer
+TX-0679,2026-06-24,Cash In,Sales - Supermarkets,Payment INV-1334,Greenfield Supermarket,2431000.0,Bank transfer
+TX-0680,2026-06-25,Cash In,Sales - Restaurants,Payment INV-1414,Corner Table Cafe,781000.0,POS
+TX-0681,2026-06-26,Cash In,Sales - Supermarkets,Payment INV-1375,Greenfield Supermarket,4942000.0,Bank transfer
+TX-0682,2026-06-26,Cash In,Sales - Supermarkets,Payment INV-1355,Greenfield Supermarket,3669000.0,Bank transfer
+TX-0683,2026-06-28,Cash In,Sales - Supermarkets,Payment INV-1378,Palm Court Stores,1373000.0,Bank transfer
+TX-0684,2026-06-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),6000000.0,Bank transfer
+TX-0685,2026-06-28,Cash In,Sales - Supermarkets,Payment INV-1376,Greenfield Supermarket,4935000.0,Bank transfer
+TX-0686,2026-06-29,Cash In,Sales - Restaurants,Payment INV-1412,Corner Table Cafe,736000.0,Bank transfer
+TX-0687,2026-06-29,Cash In,Sales - Restaurants,Payment INV-1405,Spice Route Kitchen,1612000.0,Bank transfer
+TX-0688,2026-06-30,Cash In,Sales - Restaurants,Payment INV-1413,Corner Table Cafe,859000.0,Bank transfer
+TX-0689,2026-06-30,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,46000.0,Bank
+TX-0690,2026-06-30,Cash In,Sales - Restaurants,Payment INV-1402,Harbour View Restaurant,1229000.0,Bank transfer
+TX-0691,2026-07-01,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,395000.0,Cash
+TX-0692,2026-07-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1400000.0,Bank transfer
+TX-0693,2026-07-01,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2249000.0,Bank transfer
+TX-0694,2026-07-06,Cash In,Sales - Restaurants,Payment INV-1406,Spice Route Kitchen,1499000.0,Bank transfer
+TX-0695,2026-07-09,Cash In,Sales - Supermarkets,Payment INV-1354,Greenfield Supermarket,3931000.0,Bank transfer
+TX-0696,2026-07-12,Cash In,Sales - Supermarkets,Payment INV-1411,Kings Mart,1620000.0,Bank transfer
+TX-0697,2026-07-12,Cash In,Sales - Restaurants,Payment INV-1404,Harbour View Restaurant,1093000.0,Bank transfer
+TX-0698,2026-07-14,Cash In,Sales - Supermarkets,Payment INV-1396,Greenfield Supermarket,2347000.0,Bank transfer
+TX-0699,2026-07-15,Cash In,Sales - Supermarkets,Payment INV-1399,Palm Court Stores,1653000.0,Bank transfer
+TX-0700,2026-07-15,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,308000.0,Cash
+TX-0701,2026-07-15,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,775000.0,Bank transfer
+TX-0702,2026-07-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0703,2026-07-16,Cash In,Sales - Hotels,Payment INV-1389,Sunrise Hotel Lagos,2322000.0,Bank transfer
+TX-0704,2026-07-17,Cash Out,Marketing,Social media ads and flyers,Ad platforms,269000.0,Card
+TX-0705,2026-07-17,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2112000.0,Bank transfer
+TX-0706,2026-07-17,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,340000.0,Bank transfer
+TX-0707,2026-07-17,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2793000.0,Bank transfer
+TX-0708,2026-07-18,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2645000.0,Bank transfer
+TX-0709,2026-07-18,Cash In,Sales - Supermarkets,Payment INV-1400,Palm Court Stores,1676000.0,Bank transfer
+TX-0710,2026-07-19,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2471000.0,Bank transfer
+TX-0711,2026-07-19,Cash In,Sales - Supermarkets,Payment INV-1395,Greenfield Supermarket,2102000.0,Bank transfer
+TX-0712,2026-07-19,Cash In,Sales - Restaurants,Payment INV-1437,Corner Table Cafe,843000.0,Bank transfer
+TX-0713,2026-07-19,Cash In,Sales - Supermarkets,Payment INV-1410,Kings Mart,1274000.0,POS
+TX-0714,2026-07-20,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,242000.0,Cash
+TX-0715,2026-07-22,Cash In,Sales - Restaurants,Payment INV-1438,Corner Table Cafe,737000.0,Bank transfer
+TX-0716,2026-07-24,Cash In,Sales - Supermarkets,Payment INV-1401,Palm Court Stores,1372000.0,Bank transfer
+TX-0717,2026-07-25,Cash In,Sales - Hotels,Payment INV-1407,Sunrise Hotel Lagos,1470000.0,Bank transfer
+TX-0718,2026-07-26,Cash In,Sales - Hotels,Payment INV-1409,Sunrise Hotel Lagos,1365000.0,Bank transfer
+TX-0719,2026-07-28,Cash In,Sales - Hotels,Payment INV-1408,Sunrise Hotel Lagos,1272000.0,Bank transfer
+TX-0720,2026-07-28,Cash In,Sales - Supermarkets,Payment INV-1397,Greenfield Supermarket,2321000.0,Bank transfer
+TX-0721,2026-07-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),6000000.0,Bank transfer
+TX-0722,2026-07-29,Cash In,Sales - Supermarkets,Payment INV-1433,Kings Mart,692000.0,POS
+TX-0723,2026-07-29,Cash In,Sales - Restaurants,Payment INV-1423,Harbour View Restaurant,871000.0,Bank transfer
+TX-0724,2026-07-30,Cash In,Sales - Supermarkets,Payment INV-1434,Kings Mart,633000.0,Bank transfer
+TX-0725,2026-07-31,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,240000.0,Cash
+TX-0726,2026-07-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,84000.0,Bank
+TX-0727,2026-08-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1400000.0,Bank transfer
+TX-0728,2026-08-01,Cash In,Sales - Supermarkets,Payment INV-1432,Kings Mart,647000.0,Bank transfer
+TX-0729,2026-08-03,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,3101000.0,Bank transfer
+TX-0730,2026-08-03,Cash In,Sales - Restaurants,Payment INV-1427,Spice Route Kitchen,727000.0,Bank transfer
+TX-0731,2026-08-04,Cash In,Sales - Supermarkets,Payment INV-1398,Greenfield Supermarket,1994000.0,Bank transfer
+TX-0732,2026-08-05,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,805000.0,Bank transfer
+TX-0733,2026-08-06,Cash In,Sales - Restaurants,Payment INV-1422,Harbour View Restaurant,880000.0,Bank transfer
+TX-0734,2026-08-08,Cash In,Sales - Restaurants,Payment INV-1426,Spice Route Kitchen,705000.0,Bank transfer
+TX-0735,2026-08-09,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,399000.0,Cash
+TX-0736,2026-08-10,Cash In,Sales - Restaurants,Payment INV-1424,Harbour View Restaurant,709000.0,Bank transfer
+TX-0737,2026-08-11,Cash In,Sales - Supermarkets,Payment INV-1435,Kings Mart,734000.0,Bank transfer
+TX-0738,2026-08-11,Cash In,Sales - Restaurants,Payment INV-1425,Spice Route Kitchen,601000.0,Bank transfer
+TX-0739,2026-08-12,Cash In,Sales - Restaurants,Payment INV-1421,Harbour View Restaurant,719000.0,Bank transfer
+TX-0740,2026-08-12,Cash In,Sales - Restaurants,Payment INV-1436,Corner Table Cafe,666000.0,Bank transfer
+TX-0741,2026-08-14,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,273000.0,Cash
+TX-0742,2026-08-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0743,2026-08-15,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2794000.0,Bank transfer
+TX-0744,2026-08-16,Cash In,Sales - Supermarkets,Payment INV-1417,Greenfield Supermarket,2774000.0,Bank transfer
+TX-0745,2026-08-16,Cash In,Sales - Supermarkets,Payment INV-1415,Greenfield Supermarket,3033000.0,Bank transfer
+TX-0746,2026-08-19,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,315000.0,Cash
+TX-0747,2026-08-19,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,363000.0,Cash
+TX-0748,2026-08-20,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2590000.0,Bank transfer
+TX-0749,2026-08-20,Cash Out,Marketing,Social media ads and flyers,Ad platforms,263000.0,Card
+TX-0750,2026-08-21,Cash In,Sales - Restaurants,Payment INV-1447,Harbour View Restaurant,964000.0,Bank transfer
+TX-0751,2026-08-21,Cash In,Sales - Restaurants,Payment INV-1428,Spice Route Kitchen,706000.0,Bank transfer
+TX-0752,2026-08-24,Cash In,Sales - Restaurants,Payment INV-1458,Corner Table Cafe,646000.0,Bank transfer
+TX-0753,2026-08-24,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,386000.0,Bank transfer
+TX-0754,2026-08-25,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2311000.0,Bank transfer
+TX-0755,2026-08-26,Cash In,Sales - Supermarkets,Payment INV-1419,Palm Court Stores,1418000.0,Bank transfer
+TX-0756,2026-08-27,Cash In,Sales - Supermarkets,Payment INV-1418,Palm Court Stores,1658000.0,Bank transfer
+TX-0757,2026-08-27,Cash In,Sales - Restaurants,Payment INV-1449,Spice Route Kitchen,1120000.0,Bank transfer
+TX-0758,2026-08-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),6000000.0,Bank transfer
+TX-0759,2026-08-29,Cash In,Sales - Restaurants,Payment INV-1445,Harbour View Restaurant,848000.0,Bank transfer
+TX-0760,2026-08-29,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2552000.0,Bank transfer
+TX-0761,2026-08-30,Cash In,Sales - Restaurants,Payment INV-1459,Corner Table Cafe,579000.0,Bank transfer
+TX-0762,2026-08-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,87000.0,Bank
+TX-0763,2026-08-31,Cash In,Sales - Restaurants,Payment INV-1444,Harbour View Restaurant,792000.0,Bank transfer
+TX-0764,2026-09-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1400000.0,Bank transfer
+TX-0765,2026-09-02,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,266000.0,Cash
+TX-0766,2026-09-03,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,385000.0,Cash
+TX-0767,2026-09-04,Cash In,Sales - Restaurants,Payment INV-1446,Harbour View Restaurant,871000.0,Bank transfer
+TX-0768,2026-09-05,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,3096000.0,Bank transfer
+TX-0769,2026-09-05,Cash In,Sales - Restaurants,Payment INV-1460,Corner Table Cafe,612000.0,Bank transfer
+TX-0770,2026-09-05,Cash In,Sales - Hotels,Payment INV-1431,Sunrise Hotel Lagos,1119000.0,Bank transfer
+TX-0771,2026-09-05,Cash In,Sales - Hotels,Payment INV-1430,Sunrise Hotel Lagos,1176000.0,POS
+TX-0772,2026-09-05,Cash In,Sales - Restaurants,Payment INV-1448,Spice Route Kitchen,996000.0,Bank transfer
+TX-0773,2026-09-07,Cash In,Sales - Supermarkets,Payment INV-1456,Kings Mart,820000.0,Bank transfer
+TX-0774,2026-09-08,Cash In,Sales - Supermarkets,Payment INV-1457,Kings Mart,824000.0,Bank transfer
+TX-0775,2026-09-08,Cash In,Sales - Supermarkets,Payment INV-1441,Greenfield Supermarket,3310000.0,Bank transfer
+TX-0776,2026-09-09,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2433000.0,Bank transfer
+TX-0777,2026-09-09,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,314000.0,Cash
+TX-0778,2026-09-09,Cash In,Sales - Supermarkets,Payment INV-1420,Palm Court Stores,1656000.0,Bank transfer
+TX-0779,2026-09-10,Cash In,Sales - Hotels,Payment INV-1429,Sunrise Hotel Lagos,1285000.0,Bank transfer
+TX-0780,2026-09-11,Cash In,Sales - Restaurants,Payment INV-1480,Corner Table Cafe,911000.0,Bank transfer
+TX-0781,2026-09-12,Cash In,Sales - Supermarkets,Payment INV-1416,Greenfield Supermarket,3054000.0,Bank transfer
+TX-0782,2026-09-12,Cash In,Sales - Restaurants,Payment INV-1461,Corner Table Cafe,528000.0,Bank transfer
+TX-0783,2026-09-12,Cash In,Sales - Restaurants,Payment INV-1478,Corner Table Cafe,897000.0,Bank transfer
+TX-0784,2026-09-13,Cash In,Sales - Supermarkets,Payment INV-1454,Kings Mart,655000.0,Bank transfer
+TX-0785,2026-09-13,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2786000.0,Bank transfer
+TX-0786,2026-09-14,Cash In,Sales - Supermarkets,Payment INV-1442,Palm Court Stores,2220000.0,Bank transfer
+TX-0787,2026-09-14,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,395000.0,Cash
+TX-0788,2026-09-14,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,453000.0,Bank transfer
+TX-0789,2026-09-14,Cash In,Sales - Restaurants,Payment INV-1450,Spice Route Kitchen,896000.0,POS
+TX-0790,2026-09-15,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,854000.0,Bank transfer
+TX-0791,2026-09-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0792,2026-09-18,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2314000.0,Bank transfer
+TX-0793,2026-09-19,Cash In,Sales - Hotels,Payment INV-1453,Sunrise Hotel Lagos,1347000.0,Bank transfer
+TX-0794,2026-09-19,Cash Out,Marketing,Social media ads and flyers,Ad platforms,223000.0,Card
+TX-0795,2026-09-20,Cash In,Sales - Supermarkets,Payment INV-1443,Palm Court Stores,2221000.0,Bank transfer
+TX-0796,2026-09-20,Cash In,Sales - Supermarkets,Payment INV-1455,Kings Mart,716000.0,Bank transfer
+TX-0797,2026-09-21,Cash Out,Taxes,VAT and company tax payment,FIRS / LIRS,2230000.0,Bank transfer
+TX-0798,2026-09-22,Cash In,Sales - Restaurants,Payment INV-1472,Spice Route Kitchen,928000.0,Bank transfer
+TX-0799,2026-09-22,Cash In,Sales - Restaurants,Payment INV-1469,Harbour View Restaurant,947000.0,Bank transfer
+TX-0800,2026-09-25,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2999000.0,Bank transfer
+TX-0801,2026-09-26,Cash In,Sales - Supermarkets,Payment INV-1440,Greenfield Supermarket,3059000.0,Bank transfer
+TX-0802,2026-09-28,Cash In,Sales - Restaurants,Payment INV-1479,Corner Table Cafe,970000.0,Bank transfer
+TX-0803,2026-09-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),6000000.0,Bank transfer
+TX-0804,2026-09-29,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2819000.0,Bank transfer
+TX-0805,2026-09-30,Cash In,Sales - Hotels,Payment INV-1451,Sunrise Hotel Lagos,1304000.0,Bank transfer
+TX-0806,2026-09-30,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,42000.0,Bank
+TX-0807,2026-10-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1400000.0,Bank transfer
+TX-0808,2026-10-04,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,378000.0,Cash
+TX-0809,2026-10-04,Cash In,Sales - Supermarkets,Payment INV-1439,Greenfield Supermarket,3432000.0,Bank transfer
+TX-0810,2026-10-05,Cash In,Sales - Supermarkets,Payment INV-1477,Kings Mart,1586000.0,Bank transfer
+TX-0811,2026-10-06,Cash In,Sales - Restaurants,Payment INV-1471,Spice Route Kitchen,1050000.0,Bank transfer
+TX-0812,2026-10-06,Cash In,Sales - Restaurants,Payment INV-1470,Harbour View Restaurant,842000.0,Bank transfer
+TX-0813,2026-10-07,Cash In,Sales - Restaurants,Payment INV-1468,Harbour View Restaurant,858000.0,Bank transfer
+TX-0814,2026-10-07,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,3402000.0,Bank transfer
+TX-0815,2026-10-08,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,281000.0,Cash
+TX-0816,2026-10-08,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,246000.0,Cash
+TX-0817,2026-10-09,Cash In,Sales - Hotels,Payment INV-1452,Sunrise Hotel Lagos,1217000.0,Bank transfer
+TX-0818,2026-10-09,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,404000.0,Bank transfer
+TX-0819,2026-10-09,Cash In,Sales - Restaurants,Payment INV-1473,Spice Route Kitchen,914000.0,Bank transfer
+TX-0820,2026-10-10,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,278000.0,Cash
+TX-0821,2026-10-12,Cash In,Sales - Restaurants,Payment INV-1502,Corner Table Cafe,1450000.0,Bank transfer
+TX-0822,2026-10-13,Cash In,Sales - Supermarkets,Payment INV-1466,Palm Court Stores,2879000.0,Bank transfer
+TX-0823,2026-10-13,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,3560000.0,Bank transfer
+TX-0824,2026-10-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0825,2026-10-15,Cash In,Sales - Restaurants,Payment INV-1467,Harbour View Restaurant,1093000.0,Bank transfer
+TX-0826,2026-10-18,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2775000.0,Bank transfer
+TX-0827,2026-10-20,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,832000.0,Bank transfer
+TX-0828,2026-10-21,Cash Out,Raw Materials & Stock,Stock purchase,Fresh Farm Agro,2546000.0,Bank transfer
+TX-0829,2026-10-22,Cash Out,Marketing,Social media ads and flyers,Ad platforms,340000.0,Card
+TX-0830,2026-10-23,Cash In,Sales - Restaurants,Payment INV-1489,Harbour View Restaurant,868000.0,Bank transfer
+TX-0831,2026-10-24,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,3110000.0,Bank transfer
+TX-0832,2026-10-24,Cash In,Sales - Hotels,Payment INV-1475,Sunrise Hotel Lagos,2150000.0,Bank transfer
+TX-0833,2026-10-26,Cash In,Sales - Supermarkets,Payment INV-1465,Palm Court Stores,2539000.0,Bank transfer
+TX-0834,2026-10-27,Cash In,Sales - Supermarkets,Payment INV-1476,Kings Mart,1566000.0,Bank transfer
+TX-0835,2026-10-27,Cash In,Sales - Restaurants,Payment INV-1491,Harbour View Restaurant,1025000.0,Bank transfer
+TX-0836,2026-10-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),6000000.0,Bank transfer
+TX-0837,2026-10-31,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,52000.0,Bank
+TX-0838,2026-10-31,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2439000.0,Bank transfer
+TX-0839,2026-11-01,Cash In,Sales - Supermarkets,Payment INV-1463,Greenfield Supermarket,2990000.0,Bank transfer
+TX-0840,2026-11-01,Cash Out,Rent,"Warehouse and office rent, Ikeja",Landlord,1400000.0,Bank transfer
+TX-0841,2026-11-02,Cash In,Sales - Restaurants,Payment INV-1494,Spice Route Kitchen,890000.0,Bank transfer
+TX-0842,2026-11-02,Cash In,Sales - Supermarkets,Payment INV-1486,Palm Court Stores,2014000.0,Bank transfer
+TX-0843,2026-11-02,Cash In,Sales - Supermarkets,Payment INV-1464,Greenfield Supermarket,2809000.0,Bank transfer
+TX-0844,2026-11-04,Cash Out,Raw Materials & Stock,Stock purchase,Ikorodu Poultry Suppliers,2862000.0,Bank transfer
+TX-0845,2026-11-06,Cash In,Sales - Hotels,Payment INV-1474,Sunrise Hotel Lagos,2155000.0,Bank transfer
+TX-0846,2026-11-06,Cash Out,Packaging,"Boxes, bags and cold packs",Packaging supplier,432000.0,Bank transfer
+TX-0847,2026-11-07,Cash In,Sales - Supermarkets,Payment INV-1462,Greenfield Supermarket,3283000.0,Bank transfer
+TX-0848,2026-11-07,Cash In,Sales - Restaurants,Payment INV-1490,Harbour View Restaurant,1138000.0,Bank transfer
+TX-0849,2026-11-07,Cash In,Sales - Restaurants,Payment INV-1501,Corner Table Cafe,1192000.0,Bank transfer
+TX-0850,2026-11-08,Cash Out,Marketing,Social media ads and flyers,Ad platforms,277000.0,Card
+TX-0851,2026-11-08,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,3199000.0,Bank transfer
+TX-0852,2026-11-09,Cash Out,Electricity & Generator,Power and generator diesel,Ikeja Electric / diesel,891000.0,Bank transfer
+TX-0853,2026-11-10,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,327000.0,Cash
+TX-0854,2026-11-11,Cash In,Sales - Restaurants,Payment INV-1492,Spice Route Kitchen,815000.0,POS
+TX-0855,2026-11-11,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2596000.0,Bank transfer
+TX-0856,2026-11-11,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,265000.0,Cash
+TX-0857,2026-11-13,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,283000.0,Cash
+TX-0858,2026-11-15,Cash Out,Loan Repayment,Monthly repayment on bank loan,Bank,1800000.0,Bank transfer
+TX-0859,2026-11-15,Cash In,Sales - Hotels,Payment INV-1497,Sunrise Hotel Lagos,1797000.0,POS
+TX-0860,2026-11-15,Cash In,Sales - Supermarkets,Payment INV-1484,Greenfield Supermarket,2881000.0,POS
+TX-0861,2026-11-17,Cash In,Sales - Restaurants,Payment INV-1493,Spice Route Kitchen,963000.0,Bank transfer
+TX-0862,2026-11-17,Cash Out,Raw Materials & Stock,Stock purchase,Ajah Grains Depot,2753000.0,Bank transfer
+TX-0863,2026-11-18,Cash In,Sales - Supermarkets,Payment INV-1485,Palm Court Stores,1556000.0,Bank transfer
+TX-0864,2026-11-18,Cash In,Sales - Restaurants,Payment INV-1495,Spice Route Kitchen,744000.0,Bank transfer
+TX-0865,2026-11-19,Cash In,Sales - Supermarkets,Payment INV-1499,Kings Mart,1494000.0,Bank transfer
+TX-0866,2026-11-19,Cash In,Sales - Supermarkets,Payment INV-1500,Kings Mart,1474000.0,Bank transfer
+TX-0867,2026-11-21,Cash In,Sales - Restaurants,Payment INV-1521,Corner Table Cafe,973000.0,Bank transfer
+TX-0868,2026-11-21,Cash In,Sales - Restaurants,Payment INV-1508,Harbour View Restaurant,1346000.0,Bank transfer
+TX-0869,2026-11-21,Cash In,Sales - Restaurants,Payment INV-1488,Harbour View Restaurant,1109000.0,Bank transfer
+TX-0870,2026-11-22,Cash In,Sales - Supermarkets,Payment INV-1482,Greenfield Supermarket,2376000.0,Bank transfer
+TX-0871,2026-11-24,Cash In,Sales - Supermarkets,Payment INV-1516,Kings Mart,1365000.0,Bank transfer
+TX-0872,2026-11-24,Cash In,Sales - Supermarkets,Payment INV-1487,Palm Court Stores,1651000.0,Bank transfer
+TX-0873,2026-11-25,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2979000.0,Bank transfer
+TX-0874,2026-11-27,Cash Out,Fuel & Delivery,Diesel and delivery van costs,Fuel station / van repairs,304000.0,Cash
+TX-0875,2026-11-27,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,3130000.0,Bank transfer
+TX-0876,2026-11-28,Cash Out,Salaries,Monthly payroll,Staff (14 people),6000000.0,Bank transfer
+TX-0877,2026-11-30,Cash In,Sales - Hotels,Payment INV-1498,Sunrise Hotel Lagos,1452000.0,Bank transfer
+TX-0878,2026-11-30,Cash Out,Raw Materials & Stock,Stock purchase,Mile 12 Produce Traders,2666000.0,Bank transfer
+TX-0879,2026-11-30,Cash Out,Bank Charges,Bank fees and transfer charges,Bank,83000.0,Bank
